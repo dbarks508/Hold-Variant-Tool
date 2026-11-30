@@ -72,6 +72,7 @@ export const colors = [
       aragon: "AR007-13",
       core: "CO107-13",
       walltopia: "WT007-13",
+      supr: "SP307-13"
     },
   },
   {
